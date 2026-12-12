@@ -30,3 +30,7 @@ Most of my career has been translating between what a customer needs and what th
 **AI:** Claude, Claude Code, agent skills and templates, prompt design, process mining (PM4Py), responsible AI evaluation
 **Deploying and presenting:** Streamlit, Snowflake, Tableau, Looker Studio, AWS
 **Leadership:** SE team design and capacity planning, forecasting, hiring, enablement, executive communication
+
+---
+
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/josh-blair2/)

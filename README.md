@@ -26,10 +26,10 @@ Most of my career has been translating between what a customer needs and what th
 
 #### Toolbox
 
-**Languages and data:** Python (pandas, scikit-learn, statsmodels, Pyomo), SQL (Snowflake, Redshift, dbt), Jupyter and Colab
-**AI:** Claude, Claude Code, agent skills and templates, prompt design, process mining (PM4Py), responsible AI evaluation
-**Deploying and presenting:** Streamlit, Snowflake, Tableau, Looker Studio, AWS
-**Leadership:** SE team design and capacity planning, forecasting, hiring, enablement, executive communication
+- **Languages and data:** Python (pandas, scikit-learn, statsmodels, Pyomo), SQL (Snowflake, Redshift, dbt), Jupyter and Colab
+- **AI:** Claude, Claude Code, agent skills and templates, prompt design, process mining (PM4Py), responsible AI evaluation
+- **Deploying and presenting:** Streamlit, Snowflake, Tableau, Looker Studio, AWS
+- **Leadership:** SE team design and capacity planning, forecasting, hiring, enablement, executive communication
 
 ---
 
